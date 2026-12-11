@@ -2,7 +2,7 @@ let gameTimer;
 const v=document.querySelector('#veil'), b=document.querySelector('#music'), status=document.querySelector('#audioStatus'), volume=document.querySelector('#volume');
 let busy=false; const audio=document.querySelector('#soundtrack');
 let bossMode=false, enabled=false;
-const tracks={0:'dark-fantasy.mp3',1:'boss-theme.mp3',2:'boss-phase2.mp3',3:'rage.wav',4:'victory.wav',5:'defeat.wav'};
+const tracks={0:'dark-fantasy.mp3',1:'boss-rock.mp3',2:'boss-rock-2.mp3',3:'rage.wav',4:'victory.wav',5:'defeat.wav'};
 function syncButton(){b.textContent=enabled?'♫ Couper la musique':'♫ Activer la musique';b.setAttribute('aria-pressed',String(enabled));}
 function playTrack(){if(!enabled)return;const file=tracks[Number(bossMode)];if(audio.getAttribute('src')!==file)audio.src=file;audio.loop=bossMode!==3&&bossMode!==4&&bossMode!==5;audio.volume=Number(volume.value)/100;audio.play().catch(()=>{status.textContent='Clique sur Activer la musique pour réessayer';enabled=false;syncButton();});}
 b.onclick=()=>{enabled=!enabled;syncButton();if(enabled)playTrack();else audio.pause();};
