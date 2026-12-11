@@ -1,0 +1,1 @@
+V26 — Ouvrir index.html. Musiques originales locales : exploration, phase 1 et phase 2. D ou Maj : dash ; flèches : déplacement ; Z ou haut : saut ; Espace : saut puis charge magique. Mode recruteur : accès direct à la lettre. Les liens YouTube de référence ne sont pas utilisés pour la lecture automatique.
